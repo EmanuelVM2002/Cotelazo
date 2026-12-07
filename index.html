@@ -646,18 +646,20 @@ body[data-menu="domis"] .cartbtn{display:inline-flex}
 @media(min-width:760px){.hw-gift{left:calc(50% + 48px)}}
 .hw-gift.alt{left:calc(50% + 6px);top:10%;width:84px;height:84px;font-size:21px;line-height:1;text-align:center;align-content:center}
 .hw-gift.alt small{display:block;font-family:'Inter',sans-serif;font-size:9px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;margin-bottom:1px}
-.hw-slide.ee{--c:255,60,70;background:radial-gradient(120% 90% at 50% 28%,#6d0a12 0%,#2a050a 54%,#0b0204 100%)}
-.ee .hw-waves.w1{fill:rgba(255,40,60,.3)}.ee .hw-waves.w2{fill:rgba(255,255,255,.1)}
-.ee .hw-copy h2{color:#fff}
-.ee .hw-copy h2 b{color:#ff4d5a}
-.hw-cup.ee-img{max-width:84%;max-height:100%;width:auto;height:auto;border-radius:18px;border:2px solid #fff;filter:none;box-shadow:0 0 0 3px #e0161f,0 0 34px 2px rgba(255,40,60,.6)}
-.hw-slide.ee .hw-gift{left:3%;right:auto;top:auto;bottom:-6px}
+.hw-slide.ml{--c:255,190,40;background:radial-gradient(120% 90% at 50% 28%,#4b1060 0%,#1b0623 54%,#06020a 100%)}
+.ml .hw-waves.w1{fill:rgba(255,47,154,.3)}.ml .hw-waves.w2{fill:rgba(255,201,40,.12)}
+.ml .hw-copy h2{color:#fff}
+.ml .hw-copy h2 b{color:#ffc928;font-size:1.22em;text-shadow:0 0 12px #ffae00,0 0 40px rgba(255,170,0,.8)}
+.hw-cup.ml-img{max-width:84%;max-height:100%;width:auto;height:auto;border-radius:18px;border:2px solid #fff;filter:none;box-shadow:0 0 0 3px #ffc928,0 0 34px 2px rgba(255,47,154,.6)}
+.hw-slide.ml .hw-gift{left:3%;right:auto;top:auto;bottom:-6px}
+.ml .ee-pills span{border-color:rgba(255,201,40,.85);color:#ffd96b}
+.btn.hw-go.gold{background:linear-gradient(120deg,#ffe27a,#ffb000);color:#2a1300;box-shadow:0 10px 30px -8px #ffb000}
 .ee-pills{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:8px 0 8px}
 .ee-pills span{padding:5px 12px;border-radius:99px;border:1px solid rgba(255,210,31,.8);background:rgba(0,0,0,.4);color:#ffd21f;font-size:12px;font-weight:800}
 .hw-copy p.ee-meta{margin:4px auto 14px}
 @media(min-width:760px){.hw-copy p.ee-meta{margin-left:0}}
 @media(min-width:760px){.ee-pills{justify-content:flex-start}}
-@media(max-width:759px){.hw-slide.ee .hw-stage{height:min(30vh,270px)}}
+@media(max-width:759px){.hw-slide.ml .hw-stage{height:min(30vh,270px)}}
 .hw-stage{position:relative;z-index:2;height:min(24vh,240px);display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;padding:8px 0}
 .hw-cup{position:relative;z-index:3;max-height:100%;width:auto;max-width:90%;min-height:0;object-fit:contain;filter:drop-shadow(0 0 26px rgba(var(--c),.6)) drop-shadow(0 16px 16px rgba(0,0,0,.65));transform-origin:50% 92%}
 .hw.show .hw-cup{animation:hwin 1.1s var(--ease) both,hwcup 4.6s ease-in-out 1.1s infinite}
@@ -696,7 +698,7 @@ body[data-menu="domis"] .cartbtn{display:inline-flex}
 .hw-tabs button{position:relative;overflow:hidden;width:10px;height:10px;padding:0;border:0;border-radius:99px;background:rgba(255,255,255,.35);transition:width .45s var(--ease),background .4s}
 .hw-tabs button.on{width:34px;background:rgba(255,255,255,.22)}
 .hw-tabs button::after{content:"";position:absolute;inset:0;border-radius:inherit;transform:scaleX(0);transform-origin:left;background:#fff}
-.hw-tabs button.ee::after{background:#ff4d5a}
+.hw-tabs button.ml::after{background:#ffc928}
 .hw-tabs button.on:not(.timing)::after{transform:scaleX(1)}
 .hw-tabs button.on.timing::after{animation:hwfill 4.5s linear forwards}
 @keyframes hwfill{to{transform:scaleX(1)}}
@@ -776,7 +778,7 @@ body[data-menu="puntos"] .modesw button.on{color:#032029;background:linear-gradi
 @media(min-width:760px){.fest{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:26px;padding:20px 26px 20px 20px;text-align:left}.fest-photo{max-width:none}.fest-price{justify-content:flex-start}.fest-cta{justify-content:flex-start}}
 /* ventana de inicio: Granizado Fest */
 .hw-eye{display:none}
-.hw[data-k="ee"] .hw-eye.ee,.hw[data-k="gf"] .hw-eye.gf{display:inline-flex}
+.hw[data-k="ml"] .hw-eye.ml,.hw[data-k="gf"] .hw-eye.gf{display:inline-flex}
 .hw-slide.gf{--c:41,216,255;background:radial-gradient(120% 90% at 50% 28%,#12308f 0%,#1a0a3d 54%,#07040f 100%)}
 .gf .hw-waves.w1{fill:rgba(255,122,26,.28)}.gf .hw-waves.w2{fill:rgba(41,216,255,.14)}
 .gf .hw-copy h2{color:#fff}
@@ -787,6 +789,19 @@ body[data-menu="puntos"] .modesw button.on{color:#032029;background:linear-gradi
 @media(max-width:759px){.hw-slide.gf .hw-stage{height:min(30vh,270px)}}
 .btn.hw-go.cyan{background:linear-gradient(120deg,#29d8ff,#2f7bff);color:#04132e;box-shadow:0 10px 30px -8px #29d8ff}
 .hw-tabs button.gf::after{background:#29d8ff}
+/* Home: sorteo #LaFamiliaDelMillón */
+.mill{position:relative;margin-top:18px;display:grid;gap:14px;align-items:center;padding:16px;border-radius:26px;overflow:hidden;isolation:isolate;text-align:center;
+  background:radial-gradient(90% 60% at 0% 0%,rgba(41,216,255,.26),transparent 70%),radial-gradient(90% 60% at 100% 0%,rgba(255,47,154,.3),transparent 70%),#0b0415;border:1px solid rgba(255,201,40,.65);box-shadow:0 0 38px -12px rgba(255,201,40,.7)}
+.mill-photo{margin:0 auto;width:100%;max-width:400px;border-radius:18px;overflow:hidden;border:2px solid #fff;box-shadow:0 0 0 3px #ffc928,0 0 30px 2px rgba(255,47,154,.5)}
+.mill-photo img{display:block;width:100%;height:auto}
+.mill-eye{display:inline-block;padding:5px 13px;border-radius:999px;background:linear-gradient(120deg,#ffe27a,#ffb000);color:#2a1300;font-size:11px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;box-shadow:0 0 18px rgba(255,176,0,.6)}
+.mill h2{margin:8px 0 0;display:grid;font-family:'Bebas Neue',sans-serif;font-weight:400;line-height:.92;letter-spacing:.04em;color:#fff}
+.mill h2 small{font-size:clamp(28px,7vw,38px)}
+.mill h2 b{font-weight:400;font-size:clamp(56px,14vw,88px);color:#ffc928;text-shadow:0 0 20px rgba(255,170,0,.75),0 3px 0 #8a4300}
+.mill p{margin:4px 0 0;font-size:13.5px;color:#eadff7}
+.mill p.mill-bonus{display:inline-block;justify-self:center;margin-top:10px;padding:6px 14px;border-radius:99px;border:1.5px dashed #ffc928;background:rgba(0,0,0,.35);color:#ffd96b;font-weight:800;font-size:13px}
+.mill-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}
+@media(min-width:760px){.mill{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:26px;padding:20px 26px 20px 20px;text-align:left}.mill-photo{max-width:none}.mill-cta{justify-content:flex-start}}
 .recochips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
 .recochips .chip{padding:9px 18px;font-size:13px}
 .recotxt{margin:12px 0 0;font-size:14px;color:var(--gold);font-style:italic}
@@ -808,35 +823,35 @@ body[data-menu="puntos"] .modesw button.on{color:#032029;background:linear-gradi
 }
 @media(max-width:350px){.mtab{padding:0 3px;font-size:13px}.cartbtn{padding:0 8px}}
 /* ---------- EVENTOS ---------- */
-/* ---------- EVENTO EN LA PESTAÑA «EVENTOS»: LA ESCUELA DEL PERREO ---------- */
-.evtx{position:relative;margin-top:18px;padding:30px 22px 26px;border-radius:30px;overflow:hidden;text-align:center;isolation:isolate;border:2px solid #ff3b3b;
-  background:radial-gradient(120% 70% at 50% 0%,#7a0a12 0%,#3a050b 52%,#16030a 100%);box-shadow:0 0 58px -14px rgba(255,40,50,.85)}
-.evtx::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(55% 36% at 92% 0%,rgba(255,255,255,.14),transparent 70%),radial-gradient(60% 40% at 0% 100%,rgba(255,40,70,.3),transparent 70%),repeating-linear-gradient(115deg,rgba(0,0,0,.2) 0 2px,transparent 2px 16px)}
+/* ---------- EVENTO EN LA PESTAÑA «EVENTOS»: SORTEO #LAFAMILIADELMILLÓN ---------- */
+.evtx{position:relative;margin-top:18px;padding:26px 18px 22px;border-radius:30px;overflow:hidden;text-align:center;isolation:isolate;border:2px solid #ffc928;
+  background:radial-gradient(80% 45% at 0% 0%,rgba(41,216,255,.3),transparent 70%),radial-gradient(80% 45% at 100% 0%,rgba(255,47,154,.34),transparent 70%),linear-gradient(180deg,#0b0415,#14061f 62%,#07030d);box-shadow:0 0 58px -14px rgba(255,201,40,.7),0 0 70px -30px rgba(255,47,154,.85)}
+.evtx::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle,rgba(255,255,255,.5) 0 1px,transparent 1.5px) 0 0/46px 46px,radial-gradient(circle,rgba(255,201,40,.55) 0 1.5px,transparent 2px) 23px 23px/46px 46px;opacity:.35}
 .evtx-top{position:relative;z-index:2;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
-.evtx-chip{padding:5px 13px;border-radius:999px;border:1px solid rgba(255,200,200,.7);background:rgba(0,0,0,.42);color:#ffe3e3;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-.evtx-chip.hot{background:linear-gradient(120deg,#ff3b3b,#c4101c);border-color:transparent;color:#fff;box-shadow:0 0 18px rgba(255,50,60,.7)}
-.evtx-title{position:relative;z-index:2;margin:14px 0 4px;font-family:'Bebas Neue',sans-serif;font-weight:400;line-height:.9;letter-spacing:.03em}
-.evtx-title span,.evtx-title b{display:block;font-weight:400;font-size:clamp(52px,14.5vw,112px);color:#ff2a2f;-webkit-text-stroke:2px #111;text-shadow:3px 3px 0 #fff,6px 6px 0 #111}
-.ee-row{position:relative;z-index:2;display:grid;gap:16px;margin-top:20px;text-align:left}
-@media(min-width:760px){.ee-row{grid-template-columns:1.05fr .95fr;align-items:center}}
-.ee-photo{position:relative;margin:0;border-radius:22px;overflow:hidden;border:2px solid #fff;box-shadow:0 0 0 3px #e0161f,0 0 40px 4px rgba(255,40,60,.55)}
-.ee-photo img{display:block;width:100%;height:auto}
-.ee-side{display:grid;gap:14px}
-.ee-note{justify-self:center;display:grid;justify-items:center;gap:0;width:min(210px,70%);padding:14px 12px 12px 22px;border-radius:6px;color:#2b2b2b;transform:rotate(-4deg);line-height:1.05;text-transform:uppercase;font-family:'Bebas Neue',sans-serif;letter-spacing:.06em;
-  background:repeating-linear-gradient(180deg,#f6f1e7 0 23px,#d8d0c1 23px 24px);box-shadow:0 10px 26px rgba(0,0,0,.5);border-left:10px dotted #7a0a12}
-.ee-note span{font-size:22px}
-.ee-note b{display:grid;place-items:center;width:78px;height:78px;margin:2px 0;border:4px solid #e0161f;border-radius:50%;font-weight:400;font-size:46px;color:#e0161f}
-.ee-promos{display:flex;align-items:center;gap:12px;padding:12px;border-radius:20px;background:rgba(0,0,0,.4);border:1px solid rgba(255,150,150,.4)}
-.ee-promos img{flex:none;width:42%;height:auto;border-radius:14px}
-.ee-promos>div{flex:1;display:grid;gap:8px}
-.ee-tag{justify-self:start;padding:3px 10px;border-radius:6px;background:#fff;color:#c4101c;font-size:11px;font-weight:900;letter-spacing:.18em;text-transform:uppercase}
-.ee-ticket{padding:8px 12px;border-radius:12px;background:linear-gradient(135deg,#e0161f,#8f0d16);border:1px dashed rgba(255,255,255,.65)}
-.ee-ticket small{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#fff}
-.ee-ticket b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:36px;line-height:1;color:#ffd21f;text-shadow:0 0 16px rgba(255,210,31,.5)}
-.ee-place{position:relative;z-index:2;margin:24px 0 0;font-family:'Bebas Neue',sans-serif;font-size:clamp(60px,18vw,120px);line-height:.9;letter-spacing:.03em;color:#fff;text-shadow:0 5px 0 rgba(0,0,0,.4)}
-.ee-styles{position:relative;z-index:2;margin:4px 0 0;font-size:clamp(14px,3.6vw,20px);font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#ffe3e3}
-.ee-when{position:relative;z-index:2;margin:10px 0 0;font-family:'Bebas Neue',sans-serif;font-size:clamp(26px,6vw,36px);letter-spacing:.06em;color:#fff}
-.evtx-cta{position:relative;z-index:2;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.evtx-chip{padding:5px 13px;border-radius:999px;border:1px solid rgba(255,201,40,.8);background:rgba(0,0,0,.45);color:#ffe9a8;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.evtx-chip.hot{background:linear-gradient(120deg,#ff2f9a,#c4106a);border-color:transparent;color:#fff;box-shadow:0 0 18px rgba(255,47,154,.7)}
+.ml-row{position:relative;z-index:2;display:grid;gap:18px;margin-top:18px;text-align:left}
+@media(min-width:760px){.ml-row{grid-template-columns:1.05fr .95fr;align-items:center;gap:26px}}
+.ml-photo{margin:0;border-radius:22px;overflow:hidden;border:2px solid #fff;box-shadow:0 0 0 3px #ffc928,0 0 40px 4px rgba(255,47,154,.55)}
+.ml-photo img{display:block;width:100%;height:auto}
+.ml-side{display:grid;gap:14px}
+.ml-prize{display:grid;justify-items:center;text-align:center;line-height:1;font-family:'Bebas Neue',sans-serif;letter-spacing:.04em;color:#fff}
+.ml-prize small{font-size:clamp(30px,8vw,44px)}
+.ml-prize b{font-weight:400;font-size:clamp(58px,15vw,96px);color:#ffc928;text-shadow:0 0 22px rgba(255,170,0,.75),0 4px 0 #8a4300}
+.ml-prize span{font-size:clamp(22px,5.4vw,30px);letter-spacing:.08em}
+.ml-h{margin:2px 0 0;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:28px;letter-spacing:.05em;color:#ffd96b}
+.ml-steps{list-style:none;margin:0;padding:0;display:grid;gap:9px;counter-reset:ml}
+.ml-steps li{counter-increment:ml;display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);font-size:14px;line-height:1.35;color:#f4eefb}
+.ml-steps li::before{content:counter(ml);flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#ffe27a,#ffb000);color:#2a1300;font-family:'Bebas Neue',sans-serif;font-size:20px;line-height:1}
+.ml-bonus{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;background:linear-gradient(135deg,rgba(255,47,154,.3),rgba(255,176,0,.22));border:1.5px dashed #ffc928;font-size:14px;line-height:1.4;color:#fff}
+.ml-bonus b{flex:none;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:40px;line-height:1;color:#ffc928;text-shadow:0 0 16px rgba(255,170,0,.6)}
+.ml-bonus strong{color:#ffd96b}
+.ml-where{position:relative;z-index:2;margin:18px 0 0;font-family:'Bebas Neue',sans-serif;font-size:clamp(24px,6vw,32px);letter-spacing:.06em;color:#fff}
+.ml-where span{display:block;margin-top:2px;font-family:'Inter',sans-serif;font-size:13.5px;font-weight:600;letter-spacing:0;color:#ffd96b}
+.evtx-cta{position:relative;z-index:2;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.ml-tyc{position:relative;z-index:2;margin-top:16px;text-align:left;font-size:12px;line-height:1.5;color:#cdbfe0}
+.ml-tyc summary{cursor:pointer;text-align:center;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:11px;color:#ffd96b}
+.ml-tyc p{margin:8px 0 0}
 
 /* ---------- HOME COMPACTO: carruseles y promo delgada ---------- */
 .hsec{margin-top:26px}
@@ -1064,25 +1079,25 @@ body.cart-open .wafab,body.modal-open .wafab{display:none}
   <div class="hw-card">
     <div class="hw-inner">
       <button class="hw-x" type="button" data-act="hwclose" id="hwX" aria-label="Cerrar">×</button>
-      <div class="hw-head"><span class="hw-eye gf"><span aria-hidden="true">🥤</span> <span data-i18n="gfHead">Granizado Fest</span> <span aria-hidden="true">🥤</span></span><span class="hw-eye ee"><span aria-hidden="true">🎓</span> <span data-i18n="eeHead">Evento en Manrique</span> <span aria-hidden="true">🎓</span></span></div>
+      <div class="hw-head"><span class="hw-eye gf"><span aria-hidden="true">🥤</span> <span data-i18n="gfHead">Granizado Fest</span> <span aria-hidden="true">🥤</span></span><span class="hw-eye ml"><span aria-hidden="true">🎁</span> <span data-i18n="mlHead">Sorteo de Navidad</span> <span aria-hidden="true">🎁</span></span></div>
       <div class="hw-slides" id="hwSlides">
 
-        <section class="hw-slide ee on" data-k="ee" data-ev="escuela" aria-labelledby="eeTitle">
-          <div class="hw-fall" id="eeConf" aria-hidden="true"></div>
+        <section class="hw-slide ml on" data-k="ml" data-ev="millon" aria-labelledby="mlTitle">
+          <div class="hw-fall" id="mlConf" aria-hidden="true"></div>
           <svg class="hw-waves w2" viewBox="0 0 2400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 q150 -52 300 0 t300 0 t300 0 t300 0 t300 0 t300 0 t300 0 t300 0 V120 H0Z"/></svg>
           <svg class="hw-waves w1" viewBox="0 0 2400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 q150 -46 300 0 t300 0 t300 0 t300 0 t300 0 t300 0 t300 0 t300 0 V120 H0Z"/></svg>
           <div class="hw-stage">
             <div class="hw-rays" aria-hidden="true"></div>
             <i class="hw-ring" aria-hidden="true"></i><i class="hw-ring" aria-hidden="true"></i><i class="hw-ring" aria-hidden="true"></i><i class="hw-ring" aria-hidden="true"></i>
-            <img class="hw-cup ee-img" src="img/escuela-perreo.webp" width="640" height="700" alt="" decoding="async">
-            <span class="hw-gift alt" aria-hidden="true"><small data-i18n="eeSat">Sáb</small>28 NOV</span>
+            <img class="hw-cup ml-img" src="img/familia-millon.webp" width="720" height="632" alt="" decoding="async">
+            <span class="hw-gift alt" aria-hidden="true"><small data-i18n="mlSort">Sorteo</small>24 DIC</span>
           </div>
           <div class="hw-copy">
-            <h2 id="eeTitle"><span data-i18n="eeT1">La Escuela</span><b data-i18n="eeT2">del Perreo</b></h2>
-            <span class="hw-lim" data-i18n="eeLim">Sáb 28 nov · desde las 9:00 PM</span>
-            <div class="ee-pills"><span data-i18n="eePill1">2 litros por $180.000</span><span data-i18n="eePill2">Gemelas del Perreo 2x1 · $39.000</span></div>
-            <p class="ee-meta" data-i18n="eeMeta">Manrique · Clásicos, dancehall y reggaetón · DJ Xander en vivo</p>
-            <div class="hw-cta"><a class="btn hw-go red" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cra.%2047%20%2369-5%2C%20Aranjuez%2C%20Medell%C3%ADn%2C%20Antioquia%2C%20Colombia" target="_blank" rel="noopener"><span data-i18n="evGo">Cómo llegar</span></a><button class="hw-more" type="button" data-act="hwevents" data-i18n="fsMore">Ver el evento</button></div>
+            <h2 id="mlTitle"><span data-i18n="mlWin">Gana</span><b>$1.000.000</b></h2>
+            <span class="hw-lim" data-i18n="mlDate">Sorteo 24 de diciembre</span>
+            <div class="ee-pills"><span data-i18n="mlPill1">1 granizado de la familia = 1 boleta</span><span data-i18n="mlPill2">5 granizados: el 6.º gratis + 10 boletas</span></div>
+            <p class="ee-meta" data-i18n="mlMeta">Disponible en todos los Coctelazos · Sube tu foto con #LaFamiliaDelMillón</p>
+            <div class="hw-cta"><button class="btn hw-go gold" type="button" data-act="hwevents"><span data-i18n="mlGo">Cómo participar</span></button><button class="hw-more" type="button" data-act="gosedes" data-i18n="mlSedes">Ver sedes</button></div>
           </div>
         </section>
         <section class="hw-slide gf" data-k="gf" data-promo="fest" aria-labelledby="gfTitle">
@@ -1106,7 +1121,7 @@ body.cart-open .wafab,body.modal-open .wafab{display:none}
 
       </div>
       <div class="hw-foot">
-        <div class="hw-tabs" id="hwTabs" role="tablist"><button type="button" role="tab" class="ee on" aria-selected="true" aria-label="La Escuela del Perreo" data-act="hwslide" data-ev="escuela" data-i="0"></button><button type="button" role="tab" class="gf" aria-selected="false" aria-label="Granizado Fest" data-act="hwslide" data-promo="fest" data-i="1"></button></div>
+        <div class="hw-tabs" id="hwTabs" role="tablist"><button type="button" role="tab" class="ml on" aria-selected="true" aria-label="#LaFamiliaDelMillón" data-act="hwslide" data-ev="millon" data-i="0"></button><button type="button" role="tab" class="gf" aria-selected="false" aria-label="Granizado Fest" data-act="hwslide" data-promo="fest" data-i="1"></button></div>
       </div>
     </div>
   </div>
@@ -1218,8 +1233,8 @@ const RECOS = {
 };
 // Eventos con fecha. date/until: AAAA-MM-DD; el evento sale en la pestaña Eventos hasta el final de "until" y después se oculta solo (bannerHoy: true = la lámina del banner de inicio se queda también el día del evento). Cuando pase, borra su entrada y su plantilla para no dejar código muerto.
 const EVENTS = [
-  // La Escuela del Perreo en Manrique (sábado 28/11, desde las 9:00 PM): DJ Xander, promo 2 litros y Gemelas 2x1
-  {id:'escuela', date:'2026-11-28', until:'2026-11-28', bannerHoy:true, time:'9:00 PM', place:'Manrique', addr:'Cra. 47 #69-5', q:'Cra. 47 #69-5, Aranjuez, Medellín, Antioquia, Colombia', litros2:180000, gemelas:39000}
+  // Sorteo #LaFamiliaDelMillón (24/12): compra un granizado de la familia y recibe una boleta; 5 granizados = el sexto gratis + 10 boletas. La lámina del banner se queda también el día del sorteo
+  {id:'millon', date:'2026-12-24', until:'2026-12-24', bannerHoy:true, prize:1000000}
 ];
 // Promo del martes (solo se muestra de martes; los demás días sale el aviso informativo)
 const MARTES = {trad:17500, crem:19000};   // precio de cada 2x1 (tradicional y cremoso, 16 oz)
@@ -1374,7 +1389,7 @@ const DELI = SEDES.findIndex(s => s.n===DELIVERY_SEDE);
    TEXTOS DE LA INTERFAZ
    ========================================================= */
 const UI = {
-  es:{gfHead:'Granizado Fest',gfT1:'Granizado',gfT2:'Fest',gfLim:'Por tiempo limitado',gfPill1:'CocoBlue vs Manguito Spicy',gfPill2:'$15.000 c/u',gfUnit:'c/u',gfMeta:'Granizados de 16 oz · en todas las sedes y por domicilio',gfSub:'CocoBlue vs Manguito Spicy · vaso de 16 oz',gfAlt:'Granizado CocoBlue y granizado Manguito Spicy en vaso de 16 onzas',gfGo:'Ver la promo',gfOrder:'Pedir ahora',gfDomi:'Pedir por domicilio',eeHead:'Evento en Manrique',eeSat:'Sáb',eeT1:'La Escuela',eeT2:'del Perreo',eeLim:'Sáb 28 nov · desde las 9:00 PM',eePill1:'2 litros por $180.000',eePill2:'Gemelas del Perreo 2x1 · $39.000',eeMeta:'Manrique · Clásicos, dancehall y reggaetón · DJ Xander en vivo',eeAlt:'Chica con uniforme escolar sosteniendo un granizado sin límites',eeOf:'de',eePromo:'Promo Escuela',ee2L:'2 litros por solo',eeGem:'Promo Gemelas del Perreo 2x1',eeStyles:'Clásicos · Dancehall · Reggaetón',eeSince:h=>`Desde las ${h}`,eeWaBtn:'Escríbenos',eeWa:'Hola El Coctelazo 👋 Quiero la Promo Escuela en Manrique (sábado 28 de noviembre): 2 litros por $180.000 o Gemelas del Perreo 2x1 por $39.000.',fsMore:'Ver el evento',legAlc:'Prohibida la venta de alcohol a menores de 18 años.',legHealth:'El exceso de alcohol es perjudicial para la salud.',legPolicy:'Política de tratamiento de datos personales',legDrawer:'Al enviar tu pedido autorizas el tratamiento de tus datos según nuestra <a href="politica-datos.html" target="_blank" rel="noopener">política de datos personales</a>. Licor solo para mayores de 18 años.',tmr:'mañana',adultsOnly:'No se permite el ingreso de menores de edad',sugT:n=>`Te faltan <b>${n}</b> para el domicilio. Te recomendamos:`,sugAdd:'Agregar',locUse:'Usar mi ubicación',locBusy:'Buscando…',locView:'Ver en el mapa',locNeedAddr:'Escribe primero tu dirección',locErr:'No pudimos obtener tu ubicación. Revisa el permiso del navegador o escribe tu dirección.',locNo:'Tu navegador no permite compartir la ubicación.',locShared:'Ubicación compartida',locFromAddr:'Dirección en el mapa',locKm:(km,s)=>`≈ ${km} de ${s}`,locOpen:'Abrir en Waze',locRemove:'Quitar',locHint:'Puedes escribir la dirección o compartir tu ubicación: se envía junto al pedido por WhatsApp.',locMsg:'Ubicación',mbP:'Carta de punto de venta',mbPs:'precios en sede',mbD:'Carta de domicilios',mbDs:'pedido por WhatsApp',seeAll:'Ver todo',homeCatsTitle:'Explora la carta',tabEventos:'Eventos',evEmpty:'Pronto anunciaremos nuevos eventos.',evEye:'Evento',evGo:'Cómo llegar',evToday:'¡Es hoy!',evTomorrow:'¡Es mañana!',evDays:n=>`Faltan ${n} días`,evDate:'Fecha',tabHome:'Home',modeP:'Punto de venta',modeD:'Domicilios',modeAria:'Elige la carta',newb:'NUEVO',recoTitle:'Recomendados para ti',recoSub:'Elige con quién vas y te decimos qué pedir.',recoP:'Parejas',recoA:'Amigos',recoF:'Familia',recoPt:'Para una noche de dos',recoAt:'Para compartir con los amigos',recoFt:'Para toda la familia, con opciones sin licor',famTitle:'Nueva familia de granizados',famSub:'Vasos nuevos, sabores nuevos.',famAll:'Ver en la carta',evtTitle:'Eventos',evtBtn:'Ver especiales',tueEye:'¡Hoy es martes!',tueInfoEye:'Todos los martes',tueTitle:'Martes de granizado',tueSub:'Granizado tradicional y cremoso',tueTrad:'Tradicional 16 oz',tueCrem:'Cremoso 16 oz',tueNote:'Todas las sedes de Medellín, menos Provenza',tueToday:'Solo hoy',tueDays:n=>n===1?'Mañana es martes: ¡no te lo pierdas!':`Faltan ${n} días para el próximo martes`,tabPuntos:'Carta',tabDomis:'Domicilios',tabInfo:'Sedes',ctaMenu:'Ver la carta',ctaDomis:'Pedir domicilio',ctaSedes:'Nuestras sedes',
+  es:{mlHead:'Sorteo de Navidad',mlEye:'Sorteo de Navidad',mlSort:'Sorteo',mlWin:'Gana',mlDate:'Sorteo 24 de diciembre',mlOnDate:'El 24 de diciembre',mlPill1:'1 granizado de la familia = 1 boleta',mlPill2:'5 granizados: el 6.º gratis + 10 boletas',mlMeta:'Disponible en todos los Coctelazos · Sube tu foto con #LaFamiliaDelMillón',mlGo:'Cómo participar',mlSedes:'Ver sedes',mlAlt:'Los seis granizados de la Familia del Millón: Manguito Spicy, Granizados sin Límites, CocoBlue, Alpinito Fresa, Baileys y Tamarindo Spicy',mlHow:'¿Cómo participar?',mlS1:'Compra un granizado de la Familia del Millón y recibe una boleta.',mlS2:'Tómate una foto con tu granizado y el hablador de la campaña.',mlS3:'Súbela a Instagram, etiquétanos @elcoctelazo y usa #LaFamiliaDelMillón.',mlS4:'Llena tu boleta con tus datos y deposítala en la urna.',mlBonusT:'¡Ojo pues!',mlBonus:'Si compras 5 granizados de la familia, el sexto te queda GRATIS y recibes 10 boletas.',mlParche:'¡Arma el parche y cae por ese milloncito!',mlWhere:'Disponible en todos los Coctelazos',mlIg:'Ver en Instagram',mlTyc:'Términos y condiciones',mlTycText:'Participan las compras de los granizados de la Familia del Millón (Manguito Spicy, Granizados sin Límites, CocoBlue, Alpinito Fresa, Baileys y Tamarindo Spicy) en todos los Coctelazos. Cada granizado de la familia da una boleta; con la compra de 5 granizados de la familia, el sexto es gratis y se entregan 10 boletas. Para participar hay que subir a Instagram la foto con el granizado y el hablador de la campaña, etiquetar @elcoctelazo, usar #LaFamiliaDelMillón y depositar la boleta con los datos completos en la urna. El sorteo se realiza el 24 de diciembre. Aplican términos y condiciones.',mlHomeSub:'Compra un granizado de la Familia del Millón y recibe una boleta.',mlHomeBonus:'5 granizados = el 6.º gratis + 10 boletas',gfHead:'Granizado Fest',gfT1:'Granizado',gfT2:'Fest',gfLim:'Por tiempo limitado',gfPill1:'CocoBlue vs Manguito Spicy',gfPill2:'$15.000 c/u',gfUnit:'c/u',gfMeta:'Granizados de 16 oz · en todas las sedes y por domicilio',gfSub:'CocoBlue vs Manguito Spicy · vaso de 16 oz',gfAlt:'Granizado CocoBlue y granizado Manguito Spicy en vaso de 16 onzas',gfGo:'Ver la promo',gfOrder:'Pedir ahora',gfDomi:'Pedir por domicilio',fsMore:'Ver el evento',legAlc:'Prohibida la venta de alcohol a menores de 18 años.',legHealth:'El exceso de alcohol es perjudicial para la salud.',legPolicy:'Política de tratamiento de datos personales',legDrawer:'Al enviar tu pedido autorizas el tratamiento de tus datos según nuestra <a href="politica-datos.html" target="_blank" rel="noopener">política de datos personales</a>. Licor solo para mayores de 18 años.',tmr:'mañana',adultsOnly:'No se permite el ingreso de menores de edad',sugT:n=>`Te faltan <b>${n}</b> para el domicilio. Te recomendamos:`,sugAdd:'Agregar',locUse:'Usar mi ubicación',locBusy:'Buscando…',locView:'Ver en el mapa',locNeedAddr:'Escribe primero tu dirección',locErr:'No pudimos obtener tu ubicación. Revisa el permiso del navegador o escribe tu dirección.',locNo:'Tu navegador no permite compartir la ubicación.',locShared:'Ubicación compartida',locFromAddr:'Dirección en el mapa',locKm:(km,s)=>`≈ ${km} de ${s}`,locOpen:'Abrir en Waze',locRemove:'Quitar',locHint:'Puedes escribir la dirección o compartir tu ubicación: se envía junto al pedido por WhatsApp.',locMsg:'Ubicación',mbP:'Carta de punto de venta',mbPs:'precios en sede',mbD:'Carta de domicilios',mbDs:'pedido por WhatsApp',seeAll:'Ver todo',homeCatsTitle:'Explora la carta',tabEventos:'Eventos',evEmpty:'Pronto anunciaremos nuevos eventos.',evEye:'Evento',evGo:'Cómo llegar',evToday:'¡Es hoy!',evTomorrow:'¡Es mañana!',evDays:n=>`Faltan ${n} días`,evDate:'Fecha',tabHome:'Home',modeP:'Punto de venta',modeD:'Domicilios',modeAria:'Elige la carta',newb:'NUEVO',recoTitle:'Recomendados para ti',recoSub:'Elige con quién vas y te decimos qué pedir.',recoP:'Parejas',recoA:'Amigos',recoF:'Familia',recoPt:'Para una noche de dos',recoAt:'Para compartir con los amigos',recoFt:'Para toda la familia, con opciones sin licor',famTitle:'Nueva familia de granizados',famSub:'Vasos nuevos, sabores nuevos.',famAll:'Ver en la carta',evtTitle:'Eventos',evtBtn:'Ver especiales',tueEye:'¡Hoy es martes!',tueInfoEye:'Todos los martes',tueTitle:'Martes de granizado',tueSub:'Granizado tradicional y cremoso',tueTrad:'Tradicional 16 oz',tueCrem:'Cremoso 16 oz',tueNote:'Todas las sedes de Medellín, menos Provenza',tueToday:'Solo hoy',tueDays:n=>n===1?'Mañana es martes: ¡no te lo pierdas!':`Faltan ${n} días para el próximo martes`,tabPuntos:'Carta',tabDomis:'Domicilios',tabInfo:'Sedes',ctaMenu:'Ver la carta',ctaDomis:'Pedir domicilio',ctaSedes:'Nuestras sedes',
     searchLabel:'Buscar en la carta',searchPh:'Busca un granizado, una bomba, un nevecón…',surprise:'Sorpréndeme',footLine:'El Coctelazo — Medellín',
     sedesTitle:'Nuestras sedes',address:'Dirección',hours:'Horario',hoursV:'Lunes a domingo: 2:30 PM – 12:00 AM · Fines de semana hasta las 2:00 AM',hoursD:'Domicilios',hoursDV:'Todos los días: 4:30 PM – 12:30 AM',
     how:'Cómo llegar',map:'Ver mapa',hideMap:'Ocultar mapa',creditL:'© 2026 Sonetix. Páginas web a la medida.',locTitle:'Encuentra tu sede más cercana',locSub:'Te mostramos la más cerca de ti y cómo llegar',locAgain:'Actualizar mi ubicación',locAgainSub:'Volver a buscar la sede más cercana',locBusy:'Buscando tu ubicación…',
@@ -1399,7 +1414,7 @@ const UI = {
     results:(n,q)=>`${n} resultado${n===1?'':'s'} para «${q}»`,noRes:'Nada por aquí',noResSub:'Prueba con otra palabra: granizado, bomba, nevecón…',
     close:'Cerrar',top:'Volver arriba',unit:'c/u',from:'desde',pending:'Precio por confirmar',
     mNoteP:'Precio en nuestras sedes. ',mNoteGo:'Pídelo a domicilio →',liter:'Litro',half:'Media'},
-  en:{gfHead:'Granizado Fest',gfT1:'Granizado',gfT2:'Fest',gfLim:'Limited time',gfPill1:'CocoBlue vs Manguito Spicy',gfPill2:'$15,000 each',gfUnit:'each',gfMeta:'16 oz slushies · at every location and by delivery',gfSub:'CocoBlue vs Manguito Spicy · 16 oz cup',gfAlt:'CocoBlue slush and Manguito Spicy slush in 16 oz cups',gfGo:'See the deal',gfOrder:'Order now',gfDomi:'Order for delivery',eeHead:'Event at Manrique',eeSat:'Sat',eeT1:'The School',eeT2:'of Perreo',eeLim:'Sat Nov 28 · from 9:00 PM',eePill1:'2 liters for $180,000',eePill2:'Gemelas del Perreo 2x1 · $39,000',eeMeta:'Manrique · Classics, dancehall and reggaeton · Live DJ Xander',eeAlt:'Girl in a school uniform holding a limitless slush',eeOf:'of',eePromo:'School Promo',ee2L:'2 liters for only',eeGem:'Gemelas del Perreo promo 2x1',eeStyles:'Classics · Dancehall · Reggaeton',eeSince:h=>`From ${h}`,eeWaBtn:'Message us',eeWa:'Hi El Coctelazo 👋 I want the School Promo at Manrique (Saturday, November 28): 2 liters for $180,000 or Gemelas del Perreo 2x1 for $39,000.',fsMore:'See the event',legAlc:'Sale of alcohol to anyone under 18 is prohibited.',legHealth:'Excessive alcohol consumption is harmful to health.',legPolicy:'Personal data processing policy (Spanish)',legDrawer:'By sending your order you authorize the processing of your data under our <a href="politica-datos.html" target="_blank" rel="noopener">personal data policy</a> (Spanish). Alcohol is sold only to adults (18+).',tmr:'tomorrow',adultsOnly:'Minors are not allowed',sugT:n=>`You need <b>${n}</b> more for delivery. We suggest:`,sugAdd:'Add',locUse:'Use my location',locBusy:'Locating…',locView:'See on map',locNeedAddr:'Type your address first',locErr:'We could not get your location. Check the browser permission or type your address.',locNo:'Your browser does not allow sharing your location.',locShared:'Location shared',locFromAddr:'Address on the map',locKm:(km,s)=>`≈ ${km} from ${s}`,locOpen:'Open in Waze',locRemove:'Remove',locHint:'Type your address or share your location: it is sent with the order on WhatsApp.',locMsg:'Location',mbP:'In-store menu',mbPs:'venue prices',mbD:'Delivery menu',mbDs:'order via WhatsApp',seeAll:'See all',homeCatsTitle:'Explore the menu',tabEventos:'Events',evEmpty:'New events coming soon.',evEye:'Event',evGo:'Get directions',evToday:'It’s today!',evTomorrow:'It’s tomorrow!',evDays:n=>`${n} days to go`,evDate:'Date',tabHome:'Home',modeP:'In-store',modeD:'Delivery',modeAria:'Choose the menu',newb:'NEW',recoTitle:'Picked for you',recoSub:'Tell us who you’re with and we’ll tell you what to order.',recoP:'Couples',recoA:'Friends',recoF:'Family',recoPt:'For a night for two',recoAt:'To share with friends',recoFt:'For the whole family, with alcohol-free options',famTitle:'New slush family',famSub:'New cups, new flavors.',famAll:'See in the menu',evtTitle:'Events',evtBtn:'See specials',tueEye:'It’s Tuesday!',tueInfoEye:'Every Tuesday',tueTitle:'Slush Tuesday',tueSub:'Traditional and creamy slushes',tueTrad:'Traditional 16 oz',tueCrem:'Creamy 16 oz',tueNote:'All Medellín locations, except Provenza',tueToday:'Today only',tueDays:n=>n===1?'Tomorrow is Tuesday: don’t miss it!':`${n} days until next Tuesday`,tabPuntos:'Menu',tabDomis:'Delivery',tabInfo:'Locations',ctaMenu:'See the menu',ctaDomis:'Order delivery',ctaSedes:'Our locations',
+  en:{mlHead:'Christmas giveaway',mlEye:'Christmas giveaway',mlSort:'Draw',mlWin:'Win',mlDate:'Draw on December 24',mlOnDate:'On December 24',mlPill1:'1 family slush = 1 ticket',mlPill2:'Buy 5 slushes: the 6th is free + 10 tickets',mlMeta:'Available at every Coctelazo · Post your photo with #LaFamiliaDelMillón',mlGo:'How to enter',mlSedes:'See locations',mlAlt:'The six Familia del Millón slushes: Manguito Spicy, Granizados sin Límites, CocoBlue, Alpinito Fresa, Baileys and Tamarindo Spicy',mlHow:'How to enter',mlS1:'Buy a Familia del Millón slush and get a ticket.',mlS2:'Take a photo with your slush and the campaign table sign.',mlS3:'Post it on Instagram, tag @elcoctelazo and use #LaFamiliaDelMillón.',mlS4:'Fill in your ticket with your details and drop it in the box.',mlBonusT:'Heads up!',mlBonus:'Buy 5 family slushes and the sixth is FREE, plus you get 10 tickets.',mlParche:'Get your crew together and come for that million!',mlWhere:'Available at every Coctelazo',mlIg:'See on Instagram',mlTyc:'Terms and conditions',mlTycText:'Purchases of Familia del Millón slushes (Manguito Spicy, Granizados sin Límites, CocoBlue, Alpinito Fresa, Baileys and Tamarindo Spicy) at every Coctelazo take part. Each family slush earns one ticket; when you buy 5 family slushes, the sixth is free and you receive 10 tickets. To enter, post your photo with the slush and the campaign table sign on Instagram, tag @elcoctelazo, use #LaFamiliaDelMillón and drop your ticket with complete details in the box. The draw takes place on December 24. Terms and conditions apply.',mlHomeSub:'Buy a Familia del Millón slush and get a ticket.',mlHomeBonus:'5 slushes = the 6th free + 10 tickets',gfHead:'Granizado Fest',gfT1:'Granizado',gfT2:'Fest',gfLim:'Limited time',gfPill1:'CocoBlue vs Manguito Spicy',gfPill2:'$15,000 each',gfUnit:'each',gfMeta:'16 oz slushies · at every location and by delivery',gfSub:'CocoBlue vs Manguito Spicy · 16 oz cup',gfAlt:'CocoBlue slush and Manguito Spicy slush in 16 oz cups',gfGo:'See the deal',gfOrder:'Order now',gfDomi:'Order for delivery',fsMore:'See the event',legAlc:'Sale of alcohol to anyone under 18 is prohibited.',legHealth:'Excessive alcohol consumption is harmful to health.',legPolicy:'Personal data processing policy (Spanish)',legDrawer:'By sending your order you authorize the processing of your data under our <a href="politica-datos.html" target="_blank" rel="noopener">personal data policy</a> (Spanish). Alcohol is sold only to adults (18+).',tmr:'tomorrow',adultsOnly:'Minors are not allowed',sugT:n=>`You need <b>${n}</b> more for delivery. We suggest:`,sugAdd:'Add',locUse:'Use my location',locBusy:'Locating…',locView:'See on map',locNeedAddr:'Type your address first',locErr:'We could not get your location. Check the browser permission or type your address.',locNo:'Your browser does not allow sharing your location.',locShared:'Location shared',locFromAddr:'Address on the map',locKm:(km,s)=>`≈ ${km} from ${s}`,locOpen:'Open in Waze',locRemove:'Remove',locHint:'Type your address or share your location: it is sent with the order on WhatsApp.',locMsg:'Location',mbP:'In-store menu',mbPs:'venue prices',mbD:'Delivery menu',mbDs:'order via WhatsApp',seeAll:'See all',homeCatsTitle:'Explore the menu',tabEventos:'Events',evEmpty:'New events coming soon.',evEye:'Event',evGo:'Get directions',evToday:'It’s today!',evTomorrow:'It’s tomorrow!',evDays:n=>`${n} days to go`,evDate:'Date',tabHome:'Home',modeP:'In-store',modeD:'Delivery',modeAria:'Choose the menu',newb:'NEW',recoTitle:'Picked for you',recoSub:'Tell us who you’re with and we’ll tell you what to order.',recoP:'Couples',recoA:'Friends',recoF:'Family',recoPt:'For a night for two',recoAt:'To share with friends',recoFt:'For the whole family, with alcohol-free options',famTitle:'New slush family',famSub:'New cups, new flavors.',famAll:'See in the menu',evtTitle:'Events',evtBtn:'See specials',tueEye:'It’s Tuesday!',tueInfoEye:'Every Tuesday',tueTitle:'Slush Tuesday',tueSub:'Traditional and creamy slushes',tueTrad:'Traditional 16 oz',tueCrem:'Creamy 16 oz',tueNote:'All Medellín locations, except Provenza',tueToday:'Today only',tueDays:n=>n===1?'Tomorrow is Tuesday: don’t miss it!':`${n} days until next Tuesday`,tabPuntos:'Menu',tabDomis:'Delivery',tabInfo:'Locations',ctaMenu:'See the menu',ctaDomis:'Order delivery',ctaSedes:'Our locations',
     searchLabel:'Search the menu',searchPh:'Search a slush, a bomba, a nevecón…',surprise:'Surprise me',footLine:'El Coctelazo — Medellín',
     sedesTitle:'Our locations',address:'Address',hours:'Hours',hoursV:'Monday to Sunday: 2:30 PM – 12:00 AM · Weekends until 2:00 AM',hoursD:'Delivery',hoursDV:'Every day: 4:30 PM – 12:30 AM',
     how:'Get directions',map:'Show map',hideMap:'Hide map',creditL:'© 2026 Sonetix. Websites made to measure.',locTitle:'Find your nearest location',locSub:'We’ll show the closest one to you and how to get there',locAgain:'Update my location',locAgainSub:'Search for the nearest location again',locBusy:'Finding your location…',
@@ -1696,6 +1711,18 @@ function promoHTML(){
     <div class="promo-prices"><div><b>2x1</b><span>${t('tueTrad')}</span><em>${money(MARTES.trad)}</em></div><div><b>2x1</b><span>${t('tueCrem')}</span><em>${money(MARTES.crem)}</em></div></div>
     <small>${t('tueNote')}</small>${tue?'':`<div class="promo-days">${t('tueDays')(daysToTuesday())}</div>`}</section>`;
 }
+const millEv = () => EVENTS.find(e=>e.id==='millon' && (!e.until || e.until>=todayStr()));
+function millHTML(){
+  const e = millEv();
+  if (!e) return '';
+  return `<section class="mill" aria-label="${esc(t('mlEye'))}">
+    <figure class="mill-photo"><img src="img/familia-millon.webp" width="720" height="632" alt="${esc(t('mlAlt'))}" loading="lazy" decoding="async"></figure>
+    <div><span class="mill-eye">${t('mlEye')}</span>
+    <h2><small>${t('mlWin')}</small><b>${money(e.prize)}</b></h2>
+    <p>${t('mlHomeSub')}</p><p>${t('mlDate')}</p>
+    <p class="mill-bonus">${t('mlHomeBonus')}</p>
+    <div class="mill-cta"><button class="btn primary" type="button" data-act="hwevents">${t('mlGo')} →</button></div></div></section>`;
+}
 const festOn = () => { const p = BY_ID.fest; return !!p && promoOn(p); };
 function festHTML(){
   if (!festOn()) return '';
@@ -1722,28 +1749,22 @@ function familyHTML(){
     ${railHTML(items)}</section>`;
 }
 function eventDays(e){ return Math.round((Date.parse(e.date+'T00:00:00Z')-Date.parse(todayStr()+'T00:00:00Z'))/86400000); }
-function eventCardEscuela(e){
-  const d = new Date(e.date+'T12:00:00Z'), loc = state.lang==='en'?'en-US':'es-CO';
-  const wd = d.toLocaleDateString(loc,{weekday:'long',timeZone:'UTC'}).toUpperCase(), mo = d.toLocaleDateString(loc,{month:'short',timeZone:'UTC'}).replace('.','').toUpperCase();
+function eventCardMillon(e){
   const n = eventDays(e), when = n<=0 ? t('evToday') : n===1 ? t('evTomorrow') : t('evDays')(n);
-  const maps = 'https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(e.q);
-  const wa = 'https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(t('eeWa'));
   return '<article class="evtx">'
-    + '<div class="evtx-top"><span class="evtx-chip">'+t('evEye')+'</span><span class="evtx-chip hot">'+when+'</span></div>'
-    + '<h3 class="evtx-title"><span>'+t('eeT1')+'</span><b>'+t('eeT2')+'</b></h3>'
-    + '<div class="ee-row"><figure class="ee-photo"><img src="img/escuela-perreo.webp" width="640" height="700" alt="'+esc(t('eeAlt'))+'" loading="lazy" decoding="async"></figure>'
-    +   '<div class="ee-side"><div class="ee-note"><span>'+wd+'</span><b>'+String(d.getUTCDate())+'</b><span>'+t('eeOf')+' '+mo+'</span></div>'
-    +   '<div class="ee-promos"><img src="img/escuela-promos.webp" width="300" height="245" alt="" loading="lazy" decoding="async"><div><span class="ee-tag">'+t('eePromo')+'</span>'
-    +     '<div class="ee-ticket"><small>'+t('ee2L')+'</small><b>'+money(e.litros2)+'</b></div>'
-    +     '<div class="ee-ticket"><small>'+t('eeGem')+'</small><b>'+money(e.gemelas)+'</b></div></div></div></div></div>'
-    + '<p class="ee-place">'+esc(e.place)+'</p>'
-    + '<p class="ee-styles">'+t('eeStyles')+'</p>'
-    + '<p class="ee-when">'+t('eeSince')(e.time)+' · <span style="white-space:nowrap">'+esc(e.addr)+'</span></p>'
-    + '<div class="evtx-cta"><a class="btn primary" href="'+maps+'" target="_blank" rel="noopener">'+t('evGo')+' →</a><a class="btn ghost" href="'+wa+'" target="_blank" rel="noopener">'+t('eeWaBtn')+'</a></div>'
+    + '<div class="evtx-top"><span class="evtx-chip">'+t('mlEye')+'</span><span class="evtx-chip hot">'+when+'</span></div>'
+    + '<div class="ml-row"><figure class="ml-photo"><img src="img/familia-millon.webp" width="720" height="632" alt="'+esc(t('mlAlt'))+'" loading="lazy" decoding="async"></figure>'
+    +   '<div class="ml-side"><div class="ml-prize"><small>'+t('mlWin')+'</small><b>'+money(e.prize)+'</b><span>'+t('mlOnDate')+'</span></div>'
+    +   '<h4 class="ml-h">'+t('mlHow')+'</h4>'
+    +   '<ol class="ml-steps"><li>'+t('mlS1')+'</li><li>'+t('mlS2')+'</li><li>'+t('mlS3')+'</li><li>'+t('mlS4')+'</li></ol>'
+    +   '<div class="ml-bonus"><b>5+1</b><div><strong>'+t('mlBonusT')+'</strong> '+t('mlBonus')+'</div></div></div></div>'
+    + '<p class="ml-where">'+t('mlParche')+'<span>'+t('mlWhere')+'</span></p>'
+    + '<div class="evtx-cta"><button class="btn primary" type="button" data-act="gosedes">'+t('mlSedes')+' →</button><a class="btn ghost" href="https://www.instagram.com/elcoctelazo/" target="_blank" rel="noopener">'+t('mlIg')+'</a></div>'
+    + '<details class="ml-tyc"><summary>'+t('mlTyc')+'</summary><p>'+t('mlTycText')+'</p></details>'
     + '</article>';
 }
 function eventCard(e){
-  if (e.id==='escuela') return eventCardEscuela(e);
+  if (e.id==='millon') return eventCardMillon(e);
   return '';
 }
 function renderEvents(){
@@ -1757,7 +1778,7 @@ function catsHTML(){
   return `<section class="hsec hcats"><div class="sec-head"><h2>${t('homeCatsTitle')}</h2></div><div class="hcat-row">${catList().map(c=>`<button class="chip" type="button" data-act="gocat" data-c="${c.id}">${esc(pick(c))}</button>`).join('')}</div></section>`;
 }
 function renderHome(){
-  $('#homeRoot').innerHTML = modeSwHTML() + catsHTML() + `<div id="homePromo">${promoHTML()}</div>` + festHTML() + featuredHTML() + recoHTML() + familyHTML();
+  $('#homeRoot').innerHTML = modeSwHTML() + catsHTML() + `<div id="homePromo">${promoHTML()}</div>` + millHTML() + festHTML() + featuredHTML() + recoHTML() + familyHTML();
 }
 
 /* ---- sedes y ubicación ---- */
@@ -2383,7 +2404,7 @@ function refreshStatuses(){
 (function buildFx(){
   const r = Math.random;
   $('#gfConf').innerHTML = Array.from({length:16},(_,k)=>`<span class="hw-conf" style="left:${(r()*96).toFixed(1)}%;background:${['#29d8ff','#ffffff','#ff5b9a','#ffb238'][k%4]};--d:${(4+r()*4).toFixed(1)}s;--dl:${(-r()*8).toFixed(1)}s;--dx:${(r()*60-30)|0}px"></span>`).join('');
-  $('#eeConf').innerHTML = Array.from({length:16},(_,k)=>`<span class="hw-conf" style="left:${(r()*96).toFixed(1)}%;background:${['#ff2a2f','#ffffff','#ff8fb3','#ffd21f'][k%4]};--d:${(4+r()*4).toFixed(1)}s;--dl:${(-r()*8).toFixed(1)}s;--dx:${(r()*60-30)|0}px"></span>`).join('');
+  $('#mlConf').innerHTML = Array.from({length:18},(_,k)=>`<span class="hw-conf" style="left:${(r()*96).toFixed(1)}%;background:${['#ffc928','#ffffff','#ff2f9a','#29d8ff'][k%4]};--d:${(4+r()*4).toFixed(1)}s;--dl:${(-r()*8).toFixed(1)}s;--dx:${(r()*60-30)|0}px"></span>`).join('');
 })();
 /* la lámina de un evento sale del banner el mismo día en que empieza (salvo bannerHoy) y, en todo caso, cuando termina; en Eventos sigue hasta que termina */
 (function(){ $$('.hw-slide[data-promo]').forEach(el=>{ const p = BY_ID[el.dataset.promo]; if (p && promoOn(p)) return; $('#hwTabs [data-promo="'+el.dataset.promo+'"]')?.remove(); el.remove(); });
